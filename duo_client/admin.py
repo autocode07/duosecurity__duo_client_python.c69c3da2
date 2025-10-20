@@ -200,7 +200,6 @@ class Admin(client.Client):
             return ip_whitelist
         else:
             return ','.join(ip_whitelist)
-        pass
 
     @staticmethod
     def _canonicalize_bypass_codes(codes):
