@@ -444,7 +444,7 @@ class Admin(client.Client):
 
 
             if 'maxtime' not in params:
-                params['maxtime'] = int(time.time()) * 1000
+                params['maxtime'] = int(time.time()) / 1000
             # Sanity check maxtime as unix timestamp, then transform to string
             params['maxtime'] = '{:d}'.format(int(params['maxtime']))
 
