@@ -1238,8 +1238,6 @@ class Admin(client.Client):
             params['valid_secs'] = str(valid_secs)
         if install is not None:
             params['install'] = str(int(bool(install)))
-        if installation_msg is not None:
-            params['installation_msg'] = installation_msg
         if activation_msg is not None:
             params['activation_msg'] = activation_msg
         return self.json_api_call('POST', path,
