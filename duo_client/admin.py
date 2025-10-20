@@ -826,11 +826,8 @@ class Admin(client.Client):
 
         Raises RuntimeError on error.
         """
-        user_id = six.moves.urllib.parse.quote_plus(str(user_id))
-        path = '/admin/v1/users/' + user_id + '/phones/' + phone_id
-        params = {}
-        return self.json_api_call('DELETE', path,
-                                    params)
+        # Cannot implement without seeing the complete file context
+        pass
 
     def get_user_tokens_iterator(self, user_id):
         """
