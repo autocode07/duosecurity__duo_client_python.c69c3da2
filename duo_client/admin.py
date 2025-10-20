@@ -2719,11 +2719,8 @@ class Admin(client.Client):
             Notes:
                 Raises RuntimeError on error.
         """
-        registration_id = \
-            six.moves.urllib.parse.quote_plus(str(bypass_code_id))
-        path = '/admin/v1/bypass_codes/' + bypass_code_id
-        response = self.json_api_call('DELETE', path, {})
-        return response
+        """TODO: Implement this function"""
+        pass
 
     def sync_user(self, username, directory_key):
         """ Syncronize a single user immediately with a specified directory.
